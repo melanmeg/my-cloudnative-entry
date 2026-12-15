@@ -1,5 +1,5 @@
 data "external" "ci_metadata" {
-  program = ["bash", "-c", <<'SCRIPT'
+  program = ["bash", "-c", <<-SCRIPT
 set -u
 CREDS_FILE_CONTENTS=''
 if [ -n "$GOOGLE_APPLICATION_CREDENTIALS" ] && [ -r "$GOOGLE_APPLICATION_CREDENTIALS" ]; then
